@@ -1,0 +1,426 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\PLAYWRIGHT\\playwright_learning\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/day26/082_reporting.spec.ts"
+    ],
+    "configFile": "D:\\PLAYWRIGHT\\playwright_learning\\playwright.config.ts",
+    "rootDir": "D:/PLAYWRIGHT/playwright_learning/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/PLAYWRIGHT/playwright_learning/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/PLAYWRIGHT/playwright_learning/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "my_report/result.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "my_report/result.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "day26\\082_reporting.spec.ts",
+      "file": "day26/082_reporting.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "demowebshop Home Page Tests",
+          "file": "day26/082_reporting.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "@P2 @Regression logotest",
+              "ok": true,
+              "tags": [
+                "P2",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7046,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T07:06:15.862Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3651d3ba6647832f7d37-b53c8a29b5853c6d77ff",
+              "file": "day26/082_reporting.spec.ts",
+              "line": 6,
+              "column": 9
+            },
+            {
+              "title": "@P2 @Regression title test",
+              "ok": true,
+              "tags": [
+                "P2",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6202,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T07:06:15.832Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3651d3ba6647832f7d37-106006f36686353686de",
+              "file": "day26/082_reporting.spec.ts",
+              "line": 11,
+              "column": 9
+            }
+          ]
+        },
+        {
+          "title": "demowebshop User Login Tests",
+          "file": "day26/082_reporting.spec.ts",
+          "line": 19,
+          "column": 6,
+          "specs": [
+            {
+              "title": "@P1 @Sanity Login test with in-valid credentials",
+              "ok": true,
+              "tags": [
+                "P1",
+                "Sanity"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7358,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open Login Page",
+                          "duration": 2802
+                        },
+                        {
+                          "title": "Enter Login Credentials",
+                          "duration": 499
+                        },
+                        {
+                          "title": "Click Login Button",
+                          "duration": 1327
+                        },
+                        {
+                          "title": "Verify UnSuccessful Login",
+                          "duration": 225
+                        }
+                      ],
+                      "startTime": "2026-11-26T07:06:15.848Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3651d3ba6647832f7d37-4cbafc49938bbb913357",
+              "file": "day26/082_reporting.spec.ts",
+              "line": 21,
+              "column": 9
+            },
+            {
+              "title": "@P1 @Sanity Login test with valid credentials",
+              "ok": true,
+              "tags": [
+                "P1",
+                "Sanity"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 7266,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open Login Page",
+                          "duration": 2908
+                        },
+                        {
+                          "title": "Enter Login Credentials",
+                          "duration": 488
+                        },
+                        {
+                          "title": "Click Login Button",
+                          "duration": 1039
+                        },
+                        {
+                          "title": "Verify Successful Login",
+                          "duration": 462
+                        }
+                      ],
+                      "startTime": "2026-11-26T07:06:15.823Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3651d3ba6647832f7d37-c3037ec7b21d3ce88eba",
+              "file": "day26/082_reporting.spec.ts",
+              "line": 44,
+              "column": 9
+            },
+            {
+              "title": "@P2 @Regression demowebshop search test",
+              "ok": true,
+              "tags": [
+                "P2",
+                "Regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts",
+                        "line": 66,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T07:06:14.819Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts",
+                            "line": 66,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3651d3ba6647832f7d37-d348537f8a59d254318b",
+              "file": "day26/082_reporting.spec.ts",
+              "line": 66,
+              "column": 10
+            },
+            {
+              "title": "@P1 @Sanity demoblaze Login test",
+              "ok": false,
+              "tags": [
+                "P1",
+                "Sanity"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 5,
+                      "status": "failed",
+                      "duration": 10020,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'Log out' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: 'Log out' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'Log out' })\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'Log out' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: 'Log out' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'Log out' })\u001b[22m\n\n    at D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts:80:67",
+                        "location": {
+                          "file": "D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts",
+                          "column": 67,
+                          "line": 80
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 78 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#loginpassword'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'test@123X'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Log in'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 80 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Log out'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 81 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Welcome pavanol'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m\n \u001b[90m 83 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts",
+                            "column": 67,
+                            "line": 80
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: 'Log out' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: 'Log out' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: 'Log out' })\u001b[22m\n\n\n\u001b[0m \u001b[90m 78 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'#loginpassword'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'test@123X'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Log in'\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 80 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Log out'\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 81 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#nameofuser'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Welcome pavanol'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m\n \u001b[90m 83 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts:80:67\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-26T07:06:15.920Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "D:\\PLAYWRIGHT\\playwright_learning\\test-results\\day26-082_reporting-demowe-b465b-Sanity-demoblaze-Login-test-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "D:\\PLAYWRIGHT\\playwright_learning\\test-results\\day26-082_reporting-demowe-b465b-Sanity-demoblaze-Login-test-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "D:\\PLAYWRIGHT\\playwright_learning\\test-results\\day26-082_reporting-demowe-b465b-Sanity-demoblaze-Login-test-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\PLAYWRIGHT\\playwright_learning\\test-results\\day26-082_reporting-demowe-b465b-Sanity-demoblaze-Login-test-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "D:\\PLAYWRIGHT\\playwright_learning\\tests\\day26\\082_reporting.spec.ts",
+                        "column": 67,
+                        "line": 80
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3651d3ba6647832f7d37-652eee82cfc5372a2cf6",
+              "file": "day26/082_reporting.spec.ts",
+              "line": 74,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-26T07:06:14.768Z",
+    "duration": 12332.326000000001,
+    "expected": 4,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

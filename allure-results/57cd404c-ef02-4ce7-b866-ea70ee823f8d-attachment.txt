@@ -1,0 +1,11 @@
+{
+  bookingid: 259,
+  booking: {
+    firstname: 'Lorna',
+    lastname: 'Lesch-Moen',
+    totalprice: 39,
+    depositpaid: false,
+    bookingdates: { checkin: '2026-12-03', checkout: '2026-12-08' },
+    additionalneeds: 'Breakfast'
+  }
+}

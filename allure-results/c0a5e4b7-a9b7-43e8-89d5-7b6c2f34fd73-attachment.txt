@@ -1,0 +1,17 @@
+booking details before update:  {
+  firstname: 'Jim',
+  lastname: 'Brown',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-09-01', checkout: '2026-09-05' },
+  additionalneeds: 'super bowls'
+}
+Token generated:  372325fedbb3b54
+{
+  firstname: 'Scott',
+  lastname: 'Tiger',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2026-09-01', checkout: '2026-09-05' },
+  additionalneeds: 'mango'
+}

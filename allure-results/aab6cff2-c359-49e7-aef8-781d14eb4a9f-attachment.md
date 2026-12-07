@@ -1,0 +1,68 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: day34\01_API_Mocking_Network_Interceptions.spec.ts >> Mocking the request
+- Location: tests\day34\01_API_Mocking_Network_Interceptions.spec.ts:9:5
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: getByText('shubham')
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" getByText('shubham') with timeout 5000ms
+  - waiting for getByText('shubham')
+
+```
+
+```yaml
+- heading "Render a List of Fruits" [level=1]
+- paragraph: This demo app renders a list of fruits. The tests for this app mock the api call to return only mocked data, intercept the request and add a new fruit to the response and use HAR files to mock the API
+- paragraph:
+  - link "Check out the tests for this repo":
+    - /url: https://github.com/microsoft/playwright-examples/blob/main/tests/api-mocking/api-mocking.spec.ts
+- paragraph:
+  - link "Learn more on API mocking in Playwright":
+    - /url: https://playwright.dev/docs/mock
+- text: Loading...
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from "@playwright/test";
+  2  | /*
+  3  |  * API Mocking  & Network interception Demo
+  4  | 
+  5  | https://demo.playwright.dev/api-mocking/
+  6  | https://demo.playwright.dev/api-mocking/api/v1/fruits
+  7  |  */
+  8  | 
+  9  | test('Mocking the request', async({page})=>{
+  10 | 
+  11 |       // mocking
+  12 |       page.route("**/api/v1/fruits", async()=>{
+  13 |             const fakeresjson = [
+  14 |                   {name : 'kaju', id:283},
+  15 |                   {name : 'piza', id:333},
+  16 |             ]
+  17 | 
+  18 |             
+  19 |       });
+  20 | 
+> 21 |       await page.goto("https://demo.playwright.dev/api-mocking/");
+     |                                               ^ Error: expect(locator).toBeVisible() failed
+  22 |       await expect(page.getByText('shubham')).toBeVisible()
+  23 |       await expect(page.getByText('vijay')).toBeVisible()
+  24 | })
+```
